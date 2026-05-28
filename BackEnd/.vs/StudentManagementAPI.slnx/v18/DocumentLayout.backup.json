@@ -1,0 +1,388 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\berlin\\Desktop\\StudentManagementAPI\\BackEnd\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|c:\\users\\berlin\\desktop\\studentmanagementapi\\backend\\studentmanagementapi\\controller\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|solutionrelative:studentmanagementapi\\controller\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|c:\\users\\berlin\\desktop\\studentmanagementapi\\backend\\studentmanagementapi\\date\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|solutionrelative:studentmanagementapi\\date\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|c:\\users\\berlin\\desktop\\studentmanagementapi\\backend\\studentmanagementapi\\dto\\paymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|solutionrelative:studentmanagementapi\\dto\\paymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|c:\\users\\berlin\\desktop\\studentmanagementapi\\backend\\studentmanagementapi\\controller\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|solutionrelative:studentmanagementapi\\controller\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|c:\\users\\berlin\\desktop\\studentmanagementapi\\backend\\studentmanagementapi\\dto\\monthpaymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|solutionrelative:studentmanagementapi\\dto\\monthpaymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|c:\\users\\berlin\\desktop\\studentmanagementapi\\backend\\studentmanagementapi\\dto\\studentdetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|solutionrelative:studentmanagementapi\\dto\\studentdetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|c:\\users\\berlin\\desktop\\studentmanagementapi\\backend\\studentmanagementapi\\controller\\attendancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|solutionrelative:studentmanagementapi\\controller\\attendancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|c:\\users\\berlin\\desktop\\studentmanagementapi\\backend\\studentmanagementapi\\dto\\attendancedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|solutionrelative:studentmanagementapi\\dto\\attendancedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|c:\\users\\berlin\\desktop\\studentmanagementapi\\backend\\studentmanagementapi\\controller\\groupcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|solutionrelative:studentmanagementapi\\controller\\groupcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|c:\\users\\berlin\\desktop\\studentmanagementapi\\backend\\studentmanagementapi\\controller\\acccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|solutionrelative:studentmanagementapi\\controller\\acccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|c:\\users\\berlin\\desktop\\studentmanagementapi\\backend\\studentmanagementapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|solutionrelative:studentmanagementapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|c:\\users\\berlin\\desktop\\studentmanagementapi\\backend\\studentmanagementapi\\date\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|solutionrelative:studentmanagementapi\\date\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|c:\\users\\berlin\\desktop\\studentmanagementapi\\backend\\studentmanagementapi\\date\\attendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|solutionrelative:studentmanagementapi\\date\\attendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|c:\\users\\berlin\\desktop\\studentmanagementapi\\backend\\studentmanagementapi\\dto\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|solutionrelative:studentmanagementapi\\dto\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|c:\\users\\berlin\\desktop\\studentmanagementapi\\backend\\studentmanagementapi\\date\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|solutionrelative:studentmanagementapi\\date\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|c:\\users\\berlin\\desktop\\studentmanagementapi\\backend\\studentmanagementapi\\dto\\groupdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|solutionrelative:studentmanagementapi\\dto\\groupdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|c:\\users\\berlin\\desktop\\studentmanagementapi\\backend\\studentmanagementapi\\date\\group.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|solutionrelative:studentmanagementapi\\date\\group.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|c:\\users\\berlin\\desktop\\studentmanagementapi\\backend\\studentmanagementapi\\date\\grade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|solutionrelative:studentmanagementapi\\date\\grade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|c:\\users\\berlin\\desktop\\studentmanagementapi\\backend\\studentmanagementapi\\studentmanagementapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|solutionrelative:studentmanagementapi\\studentmanagementapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|c:\\users\\berlin\\desktop\\studentmanagementapi\\backend\\studentmanagementapi\\dto\\studentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|solutionrelative:studentmanagementapi\\dto\\studentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|c:\\users\\berlin\\desktop\\studentmanagementapi\\backend\\studentmanagementapi\\dto\\studentpaymentdtoclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|solutionrelative:studentmanagementapi\\dto\\studentpaymentdtoclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|c:\\users\\berlin\\desktop\\studentmanagementapi\\backend\\studentmanagementapi\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DD3E1B-9923-2955-DE98-718F4C64CD77}|StudentManagementAPI\\StudentManagementAPI.csproj|solutionrelative:studentmanagementapi\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MonthPaymentDTO.cs",
+              "DocumentMoniker": "C:\\Users\\berlin\\Desktop\\StudentManagementAPI\\BackEnd\\StudentManagementAPI\\Dto\\MonthPaymentDTO.cs",
+              "RelativeDocumentMoniker": "StudentManagementAPI\\Dto\\MonthPaymentDTO.cs",
+              "ToolTip": "C:\\Users\\berlin\\Desktop\\StudentManagementAPI\\BackEnd\\StudentManagementAPI\\Dto\\MonthPaymentDTO.cs",
+              "RelativeToolTip": "StudentManagementAPI\\Dto\\MonthPaymentDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T23:23:57.546Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StudentDetailsDTO.cs",
+              "DocumentMoniker": "C:\\Users\\berlin\\Desktop\\StudentManagementAPI\\BackEnd\\StudentManagementAPI\\Dto\\StudentDetailsDTO.cs",
+              "RelativeDocumentMoniker": "StudentManagementAPI\\Dto\\StudentDetailsDTO.cs",
+              "ToolTip": "C:\\Users\\berlin\\Desktop\\StudentManagementAPI\\BackEnd\\StudentManagementAPI\\Dto\\StudentDetailsDTO.cs",
+              "RelativeToolTip": "StudentManagementAPI\\Dto\\StudentDetailsDTO.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T23:20:46.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AttendanceController.cs",
+              "DocumentMoniker": "C:\\Users\\berlin\\Desktop\\StudentManagementAPI\\BackEnd\\StudentManagementAPI\\Controller\\AttendanceController.cs",
+              "RelativeDocumentMoniker": "StudentManagementAPI\\Controller\\AttendanceController.cs",
+              "ToolTip": "C:\\Users\\berlin\\Desktop\\StudentManagementAPI\\BackEnd\\StudentManagementAPI\\Controller\\AttendanceController.cs",
+              "RelativeToolTip": "StudentManagementAPI\\Controller\\AttendanceController.cs",
+              "ViewState": "AgIAABQBAAAAAAAAAAAQwEsBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T00:18:05.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\berlin\\Desktop\\StudentManagementAPI\\BackEnd\\StudentManagementAPI\\Controller\\StudentController.cs",
+              "RelativeDocumentMoniker": "StudentManagementAPI\\Controller\\StudentController.cs",
+              "ToolTip": "C:\\Users\\berlin\\Desktop\\StudentManagementAPI\\BackEnd\\StudentManagementAPI\\Controller\\StudentController.cs",
+              "RelativeToolTip": "StudentManagementAPI\\Controller\\StudentController.cs",
+              "ViewState": "AgIAAJoAAAAAAAAAAAAowE8AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T23:20:01.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "C:\\Users\\berlin\\Desktop\\StudentManagementAPI\\BackEnd\\StudentManagementAPI\\Dto\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "StudentManagementAPI\\Dto\\RegisterDto.cs",
+              "ToolTip": "C:\\Users\\berlin\\Desktop\\StudentManagementAPI\\BackEnd\\StudentManagementAPI\\Dto\\RegisterDto.cs",
+              "RelativeToolTip": "StudentManagementAPI\\Dto\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T22:01:40.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Grade.cs",
+              "DocumentMoniker": "C:\\Users\\berlin\\Desktop\\StudentManagementAPI\\BackEnd\\StudentManagementAPI\\Date\\Grade.cs",
+              "RelativeDocumentMoniker": "StudentManagementAPI\\Date\\Grade.cs",
+              "ToolTip": "C:\\Users\\berlin\\Desktop\\StudentManagementAPI\\BackEnd\\StudentManagementAPI\\Date\\Grade.cs",
+              "RelativeToolTip": "StudentManagementAPI\\Date\\Grade.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T21:00:40.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "GroupDTO.cs",
+              "DocumentMoniker": "C:\\Users\\berlin\\Desktop\\StudentManagementAPI\\BackEnd\\StudentManagementAPI\\Dto\\GroupDTO.cs",
+              "RelativeDocumentMoniker": "StudentManagementAPI\\Dto\\GroupDTO.cs",
+              "ToolTip": "C:\\Users\\berlin\\Desktop\\StudentManagementAPI\\BackEnd\\StudentManagementAPI\\Dto\\GroupDTO.cs",
+              "RelativeToolTip": "StudentManagementAPI\\Dto\\GroupDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T20:55:42.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "StudentManagementAPI.csproj",
+              "DocumentMoniker": "C:\\Users\\berlin\\Desktop\\StudentManagementAPI\\BackEnd\\StudentManagementAPI\\StudentManagementAPI.csproj",
+              "RelativeDocumentMoniker": "StudentManagementAPI\\StudentManagementAPI.csproj",
+              "ToolTip": "C:\\Users\\berlin\\Desktop\\StudentManagementAPI\\BackEnd\\StudentManagementAPI\\StudentManagementAPI.csproj",
+              "RelativeToolTip": "StudentManagementAPI\\StudentManagementAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-22T12:30:05.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "StudentPaymentDTOClass.cs",
+              "DocumentMoniker": "C:\\Users\\berlin\\Desktop\\StudentManagementAPI\\BackEnd\\StudentManagementAPI\\Dto\\StudentPaymentDTOClass.cs",
+              "RelativeDocumentMoniker": "StudentManagementAPI\\Dto\\StudentPaymentDTOClass.cs",
+              "ToolTip": "C:\\Users\\berlin\\Desktop\\StudentManagementAPI\\BackEnd\\StudentManagementAPI\\Dto\\StudentPaymentDTOClass.cs",
+              "RelativeToolTip": "StudentManagementAPI\\Dto\\StudentPaymentDTOClass.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T19:40:27.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PaymentController.cs",
+              "DocumentMoniker": "C:\\Users\\berlin\\Desktop\\StudentManagementAPI\\BackEnd\\StudentManagementAPI\\Controller\\PaymentController.cs",
+              "RelativeDocumentMoniker": "StudentManagementAPI\\Controller\\PaymentController.cs",
+              "ToolTip": "C:\\Users\\berlin\\Desktop\\StudentManagementAPI\\BackEnd\\StudentManagementAPI\\Controller\\PaymentController.cs",
+              "RelativeToolTip": "StudentManagementAPI\\Controller\\PaymentController.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAQwEgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T15:57:07.765Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GroupController.cs",
+              "DocumentMoniker": "C:\\Users\\berlin\\Desktop\\StudentManagementAPI\\BackEnd\\StudentManagementAPI\\Controller\\GroupController.cs",
+              "RelativeDocumentMoniker": "StudentManagementAPI\\Controller\\GroupController.cs",
+              "ToolTip": "C:\\Users\\berlin\\Desktop\\StudentManagementAPI\\BackEnd\\StudentManagementAPI\\Controller\\GroupController.cs",
+              "RelativeToolTip": "StudentManagementAPI\\Controller\\GroupController.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAkwFEAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T14:07:47.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Group.cs",
+              "DocumentMoniker": "C:\\Users\\berlin\\Desktop\\StudentManagementAPI\\BackEnd\\StudentManagementAPI\\Date\\Group.cs",
+              "RelativeDocumentMoniker": "StudentManagementAPI\\Date\\Group.cs",
+              "ToolTip": "C:\\Users\\berlin\\Desktop\\StudentManagementAPI\\BackEnd\\StudentManagementAPI\\Date\\Group.cs",
+              "RelativeToolTip": "StudentManagementAPI\\Date\\Group.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T13:11:21.983Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "C:\\Users\\berlin\\Desktop\\StudentManagementAPI\\BackEnd\\StudentManagementAPI\\Date\\Payment.cs",
+              "RelativeDocumentMoniker": "StudentManagementAPI\\Date\\Payment.cs",
+              "ToolTip": "C:\\Users\\berlin\\Desktop\\StudentManagementAPI\\BackEnd\\StudentManagementAPI\\Date\\Payment.cs",
+              "RelativeToolTip": "StudentManagementAPI\\Date\\Payment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T12:56:41.799Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PaymentDTO.cs",
+              "DocumentMoniker": "C:\\Users\\berlin\\Desktop\\StudentManagementAPI\\BackEnd\\StudentManagementAPI\\Dto\\PaymentDTO.cs",
+              "RelativeDocumentMoniker": "StudentManagementAPI\\Dto\\PaymentDTO.cs",
+              "ToolTip": "C:\\Users\\berlin\\Desktop\\StudentManagementAPI\\BackEnd\\StudentManagementAPI\\Dto\\PaymentDTO.cs",
+              "RelativeToolTip": "StudentManagementAPI\\Dto\\PaymentDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T12:56:39.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "StudentDTO.cs",
+              "DocumentMoniker": "C:\\Users\\berlin\\Desktop\\StudentManagementAPI\\BackEnd\\StudentManagementAPI\\Dto\\StudentDTO.cs",
+              "RelativeDocumentMoniker": "StudentManagementAPI\\Dto\\StudentDTO.cs",
+              "ToolTip": "C:\\Users\\berlin\\Desktop\\StudentManagementAPI\\BackEnd\\StudentManagementAPI\\Dto\\StudentDTO.cs",
+              "RelativeToolTip": "StudentManagementAPI\\Dto\\StudentDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T12:54:44.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "student.cs",
+              "DocumentMoniker": "C:\\Users\\berlin\\Desktop\\StudentManagementAPI\\BackEnd\\StudentManagementAPI\\Date\\student.cs",
+              "RelativeDocumentMoniker": "StudentManagementAPI\\Date\\student.cs",
+              "ToolTip": "C:\\Users\\berlin\\Desktop\\StudentManagementAPI\\BackEnd\\StudentManagementAPI\\Date\\student.cs",
+              "RelativeToolTip": "StudentManagementAPI\\Date\\student.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAQwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T12:54:24.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Attendance.cs",
+              "DocumentMoniker": "C:\\Users\\berlin\\Desktop\\StudentManagementAPI\\BackEnd\\StudentManagementAPI\\Date\\Attendance.cs",
+              "RelativeDocumentMoniker": "StudentManagementAPI\\Date\\Attendance.cs",
+              "ToolTip": "C:\\Users\\berlin\\Desktop\\StudentManagementAPI\\BackEnd\\StudentManagementAPI\\Date\\Attendance.cs",
+              "RelativeToolTip": "StudentManagementAPI\\Date\\Attendance.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T12:54:03.905Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AttendanceDTO.cs",
+              "DocumentMoniker": "C:\\Users\\berlin\\Desktop\\StudentManagementAPI\\BackEnd\\StudentManagementAPI\\Dto\\AttendanceDTO.cs",
+              "RelativeDocumentMoniker": "StudentManagementAPI\\Dto\\AttendanceDTO.cs",
+              "ToolTip": "C:\\Users\\berlin\\Desktop\\StudentManagementAPI\\BackEnd\\StudentManagementAPI\\Dto\\AttendanceDTO.cs",
+              "RelativeToolTip": "StudentManagementAPI\\Dto\\AttendanceDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T12:54:01.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\berlin\\Desktop\\StudentManagementAPI\\BackEnd\\StudentManagementAPI\\Date\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "StudentManagementAPI\\Date\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\berlin\\Desktop\\StudentManagementAPI\\BackEnd\\StudentManagementAPI\\Date\\AppDbContext.cs",
+              "RelativeToolTip": "StudentManagementAPI\\Date\\AppDbContext.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAswBcAAACeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T10:15:59.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\berlin\\Desktop\\StudentManagementAPI\\BackEnd\\StudentManagementAPI\\Dto\\LoginDto.cs",
+              "RelativeDocumentMoniker": "StudentManagementAPI\\Dto\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\berlin\\Desktop\\StudentManagementAPI\\BackEnd\\StudentManagementAPI\\Dto\\LoginDto.cs",
+              "RelativeToolTip": "StudentManagementAPI\\Dto\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T10:02:21.133Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AccController.cs",
+              "DocumentMoniker": "C:\\Users\\berlin\\Desktop\\StudentManagementAPI\\BackEnd\\StudentManagementAPI\\Controller\\AccController.cs",
+              "RelativeDocumentMoniker": "StudentManagementAPI\\Controller\\AccController.cs",
+              "ToolTip": "C:\\Users\\berlin\\Desktop\\StudentManagementAPI\\BackEnd\\StudentManagementAPI\\Controller\\AccController.cs",
+              "RelativeToolTip": "StudentManagementAPI\\Controller\\AccController.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAswEwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T10:00:43.983Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\berlin\\Desktop\\StudentManagementAPI\\BackEnd\\StudentManagementAPI\\Program.cs",
+              "RelativeDocumentMoniker": "StudentManagementAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\berlin\\Desktop\\StudentManagementAPI\\BackEnd\\StudentManagementAPI\\Program.cs",
+              "RelativeToolTip": "StudentManagementAPI\\Program.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAgwDcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T09:36:16.433Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
